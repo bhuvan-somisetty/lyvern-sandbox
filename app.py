@@ -1,11 +1,11 @@
-import os
+"""Sample module used to test the reviewer."""
 import subprocess
 
 
-def run(cmd, items=[]):
-    subprocess.call(cmd, shell=True)
-    return eval(items)
+def run(cmd, items=None):
+    subprocess.call(cmd, shell=False)
+    return items
 
 
 def total(values):
-    return sum(vals)
+    return sum(values)
