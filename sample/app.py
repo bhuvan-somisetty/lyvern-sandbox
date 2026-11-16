@@ -1,3 +1,3 @@
-from sample.helpers import legacy_helper
+from sample.helpers import keep_this
 
-print(legacy_helper(1))
+print(keep_this(1))
