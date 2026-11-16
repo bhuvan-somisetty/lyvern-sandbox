@@ -1,1 +1,1 @@
-LABEL = "base"
+LABEL = "from-main"
