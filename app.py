@@ -1,3 +1,4 @@
+"""Sample module used to test the reviewer."""
 import subprocess
 
 
