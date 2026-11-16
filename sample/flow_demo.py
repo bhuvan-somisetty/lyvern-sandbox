@@ -1,2 +1,2 @@
 def run(x):
-    return x
+    return eval(x)
