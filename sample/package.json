@@ -1,0 +1,6 @@
+{
+  "name": "sample",
+  "dependencies": {
+    "is-number": "7.0.0"
+  }
+}
